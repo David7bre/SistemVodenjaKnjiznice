@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Setup/Setup.vdproj" Type="Installer" />
+  <Project Path="SistemVodenjaKnjiznice/SistemVodenjaKnjiznice.csproj" Id="2597f595-c352-4560-8553-5abcc4e74f09" />
+</Solution>
